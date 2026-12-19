@@ -8,12 +8,10 @@ public class LoggerInfo {
 
         LoggerInfo app = new LoggerInfo();
         app.doSinethisng();
-
     }
 
     private void doSinethisng() {
         logger.info("Hola como están");
         logger.info("Este es mi primer programa");
-
     }
 }
